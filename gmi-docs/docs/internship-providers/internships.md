@@ -34,7 +34,9 @@ You can withdraw the offer from the button on each `Student` card. The student w
 
 ## My Interns
 
-Click on **_Interns - My Interns_** on the menu to see a list of `Students` already hired.
+Click on **_My Interns_** to see a list of `Students` already hired, and their statuses.
+
+![My Interns](images/my-interns.png)
 
 :::info
 
