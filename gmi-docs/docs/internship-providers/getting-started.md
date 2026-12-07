@@ -8,7 +8,9 @@ sidebar_position: 1
 
 Welcome to GetMyInterns! This guide will help you take your first steps.
 
-Click on **_Register_** and then on `Internship Providers` to create your account. Fill in the required data as shown on the pictures below (there may be differences in the data required according to your district's needs).
+Click on **_Register_** and then on **_Register as a provider_** to create your account. Fill in the required data as shown on the pictures below (there may be differences in the data required according to your district's needs).
+
+![Provider Register](images/register-provider.png)
 
 ![Provider Register 1](images/register-provider-1.png)
 
@@ -16,7 +18,7 @@ Click on **_Register_** and then on `Internship Providers` to create your accoun
 
 ![Provider Register 3](images/register-provider-3.png)
 
-You can add more than one `Job` post clicking on the yellow button.
+You can add more than one `Job` post clicking on the **_Add Job Post_** button.
 
 An `Admin User` can also sign you up, in which case you will receive an email.
 
@@ -36,15 +38,15 @@ To apply to more than one `Season`, just click on the active one on the menu bar
 
 ![After Registering](images/after-registering.png)
 
-Once you have been approved, you will gain access to hire interns.
+Once you have been approved, you will gain access to find and hire interns.
 
-![After Approval](images/after-approval.png)
-
-Click on **_My Info_** to edit your info or reset your password if needed.
+Click on your name on the menu bar at the top right of the screen and on **_My Info_** to edit your info or reset your password if needed.
 
 In the **_Forms_** page you will find any forms and documents related to the program.
 
-The **_Job Posts_** page will show you the `Job` posts you have already filled in for the chosen `Season`, and you can see and edit the details of each one by clicking on their title. You can add new ones by clicking on **_Add Job_**. Use the filter to toggle between `Seasons` if you have applied to more than one, or narrow your search.
+The **_Job Posts_** page will show you the `Job` posts you have already filled in for the chosen `Season`, and you can see and edit the details of each one by clicking on the **_Edit_** button. You can add new ones by clicking on **_Add a job post_**. Use the filter to toggle between `Seasons` if you have applied to more than one, or narrow your search.
+
+The **_Copy_** button will let you copy a job from any `Season` (choose from the filters) to the active `Season` chosen on the menu bar at the top of the screen.
 
 :::info
 
