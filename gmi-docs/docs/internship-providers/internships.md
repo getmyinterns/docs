@@ -14,25 +14,23 @@ If you have applied for more than one `Season`, you can toggle between active `S
 
 ## How to Search for Interns and Offer Jobs
 
-Click on **_Hire - Find Interns_**. You can select `School`, [`Area of Study`](/glossary#area-of-study), Grade, Radius and exclude `Students` who you already scheduled an interview or offered an `Internship`. For multiple selection, press the Ctrl or Shift key or CMD, depending on your device.
+Click on **_Find Interns_**. You can filter by `Job`, `School`, [`Area of Study`](/glossary#area-of-study), Grade and Distance.
 
 ![Find Interns](images/find-interns.png)
 
 You will see a list of Students who have applied to one of your `Jobs`. You will also receive an email when a `Student` applies.
 
-You can schedule an `Interview`, offer the `Job` directly or **_Reject_** the application, from the buttons on the right.
+You can schedule an `Interview`, offer the `Job` directly or **_Reject_** the application, from the buttons on the bottom of each `Student` card.
 
 Clicking on **_Offer Job_** or **_Reject_** will prompt a confirmation message.
 
 ## Tracking Your Job Offers
 
-Click on **_Hire - Job Offers_** to see a list with their statuses.
+Click on **_Job Offers_** to see a list of `Students` you have already offered a `Job` to, with their statuses.
 
 ![Job Offers](images/job-offers.png)
 
-You can reject the offer by clicking on the red button to the right.
-
-The student will receive an email letting them know the offer has been withdrawn.
+You can withdraw the offer from the button on each `Student` card. The student will receive an email letting them know the offer has been withdrawn.
 
 ## My Interns
 
