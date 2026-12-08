@@ -53,3 +53,6 @@ website/bundler-cpu-profile.json
 website/profile.json.gz
 
 
+
+# Playwright MCP screenshots and page snapshots
+.playwright-mcp/

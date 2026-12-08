@@ -4,8 +4,6 @@ sidebar_position: 2
 
 # Finding and Managing Interns
 
-In order to apply for internships the `Account Administrator` needs to approve you after [registering](/internship-providers/getting-started#registering-as-an-internship-provider).
-
 :::info
 
 If you have applied for more than one `Season`, you can toggle between active `Seasons` from the top menu.
