@@ -30,10 +30,6 @@ Enable this setting if you want the [chosen admin roles](#roles-allowed-to-appro
 
 You can choose to enable Clever so that `Students` can register to GetMyInterns using Clever single sing on.
 
-### Enable Self Service Job Placements
-
-You can enable `Students` to accept `Job` offers directly, without the need of approval. Bear in mind you need to also enable `Students` on [Hire Approval Roles](#hire-approval-roles) and [Hire Rejection Roles](#hire-rejection-roles)
-
 ### Enable Internship Provider Agreement Signature
 
 You can choose to use Jotforms platform to upload the Agreement and make it available to be signed online by the `Internship Provider`. When this is enabled and configured correctly, `Internship Providers` will see the uploaded agreement right after registration. Please note that signature of the agreement is not a requirement to approve an `Internship Provider`. It is up to the admin users to verify the agreement has been completed.
