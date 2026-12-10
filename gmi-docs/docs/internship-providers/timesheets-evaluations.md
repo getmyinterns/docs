@@ -19,7 +19,7 @@ Click on **_Timesheets_** on the top menu to see every `Timesheet` your `Interns
 The statuses are:
 
 - **Awaiting your approval**: you need to approve or reject it.
-- **Awaiting the school's approval**: you approved it, and now the school needs to approve it.
+- **Awaiting the school's approval**: the school needs to approve it.
 - **Approved**
 - **Rejected**
 
