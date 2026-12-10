@@ -6,37 +6,38 @@ sidebar_position: 3
 
 :::info
 
-If you have applied for more than one `Season`, you can toggle between active `Seasons` from the top menu.
+The **_Interviews_** page shows the interviews of your current `Season` only. If you are approved for more than one open `Season`, switch your current `Season` from the top menu to see its interviews. Interviews from `Seasons` that have ended are no longer listed.
 
 :::
 
 ## How to Schedule Interviews with Students
 
-Click on **_Find Interns_**. You can select `Job`, `School`, [`Area of Study`](/glossary#area-of-study), Grade and Distance.
+Click **_Find Interns_** in the top menu. You can filter by `Job`, `School`, `Area of Study`, grade and distance.
 
 ![Find Interns](images/find-interns.png)
 
-You will see a list of Students who have applied to one of your `Jobs`.
-
-You can schedule an `Interview`, by clicking on the **_Schedule an Interview_** button on each `Student` card.
+You will see the `Students` who have applied to your `Jobs`. To schedule an `Interview`, click **_Schedule an Interview_** on the `Student`'s card.
 
 ![Schedule Interview](images/schedule-interview1.png)
 
-When scheduling an `Interview`, you will see the `Student's` availability, and you can choose location, date and time.
+Choose the location, date and time. The `Student`'s availability is shown to help you pick a time.
 
 ![Schedule Interview](images/schedule-interview2.png)
 
-The `Student` will receive an email with the details.
+The `Student` receives an email with the interview details.
 
 :::info
 
-If the `School/District` has added an `Event`, you will have the option to schedule the interview during that `Event`. Some `Schools/Districts` have student conferences type of events and take the opportunity to perform quick interviews with organizations such as yours.
+If the `School/District` has added an `Event`, such as a job fair or student conference, you can schedule the interview during that `Event`. Many `Schools/Districts` use these events to hold quick interviews with organizations like yours.
 
 :::
 
 ## Tracking your Interviews
 
-Click on **_Interviews_** to see a list of scheduled `Interviews`. You can cancel them from the button on the `Student` card if needed. You can also offer the `Job` or reject it from here. You can also see past `Interviews`.
+Click **_Interviews_** in the top menu. Your upcoming interviews are shown as cards grouped by day, soonest first. Select **_Past_** to see interviews that have ended, most recent first.
+
+Each card shows the start and end time, where the interview takes place (the location you entered, or the `Event`'s name and address), the status of the `Student`'s application, the `Job`, and the `Student`'s `School`, `Area of study`, email and phone number.
 
 ![Interviews](images/interviews1.png)
+
 ![Interviews](images/interviews2.png)
