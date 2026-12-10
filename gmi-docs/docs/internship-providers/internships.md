@@ -16,7 +16,7 @@ Click **_Find interns_** on the top menu to see the `Students` who have applied 
 
 ![Find Interns](images/find-interns.png)
 
-Each card shows one `Student` and the `Job` post they applied to, with the date they applied, their `School`, `Area of Study`, grade and location. If the `Student` has uploaded a résumé, you can download it from the card.
+Each card shows one `Student` and the `Job` post they applied to, with the date they applied, their `School`, `Area of Study`, grade and location. If the `Student` has uploaded a résumé, you can open it from the card. PDFs open in a new tab; Word files download.
 
 You can filter the list by `School`, `Area of Study`, grade and distance, and by `Job` post if you have more than one. You can pick several options in each filter, and the list updates as soon as you change one.
 

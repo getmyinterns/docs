@@ -36,7 +36,7 @@ If the `School/District` has added an `Event`, such as a job fair or student con
 
 Click **_Interviews_** in the top menu. Your upcoming interviews are shown as cards grouped by day, soonest first. Select **_Past_** to see interviews that have ended, most recent first.
 
-Each card shows the start and end time, where the interview takes place (the location you entered, or the `Event`'s name and address), the status of the `Student`'s application, the `Job`, and the `Student`'s `School`, `Area of study`, email and phone number.
+Each card shows the start and end time, where the interview takes place (the location you entered, or the `Event`'s name and address), the status of the `Student`'s application, the `Job`, and the `Student`'s `School`, `Area of study`, email and phone number. If the `Student` has uploaded a résumé, click **_Résumé_** on the card to open it. This works on past interviews too.
 
 ![Interviews](images/interviews1.png)
 
